@@ -12,7 +12,7 @@
 <a href="https://github.com/Martinnezsavemaiwai/thai-writing-skills"><img src="assets/thai-writing-skills.svg" width="100%" alt="Floor 1: thai-writing-skills. AI agent skill for natural, context-aware Thai."></a>
 <img src="assets/lobby.svg" width="100%" alt="Lobby: Computer Engineering #27, SUT30. TCC Solution Development 3.">
 
-**Stack** · TypeScript · JavaScript · Python · Godot · Tauri · Docker · PostgreSQL · Redis
+**Stack** · TypeScript · JavaScript · Python · C# · Godot · Tauri · Docker · PostgreSQL · Redis
 
 **Earlier runs** · [Final_Project_DeepLearning](https://github.com/Martinnezsavemaiwai/Final_Project_DeepLearning) · [sut-se-tourjeans](https://github.com/Martinnezsavemaiwai/sut-se-tourjeans) · [System-Analysis](https://github.com/Martinnezsavemaiwai/System-Analysis) · [Cloud-Assignment2](https://github.com/Martinnezsavemaiwai/Cloud-Assignment2)
 
