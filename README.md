@@ -1,6 +1,8 @@
 <div align="center">
 
 <img src="assets/roof.svg" width="100%" alt="Martin Phanchiangsri. Newest floor on top. One project per floor.">
+<a href="https://github.com/Martinnezsavemaiwai/Ree"><img src="assets/ree.svg" width="100%" alt="Floor 9: Ree. Dims each monitor separately. Windows tray app."></a>
+<img src="assets/phak.svg" width="100%" alt="Floor 8: Phak, private. Thai voice-over CLI with a cloned voice.">
 <a href="https://github.com/Martinnezsavemaiwai/TokenGauge"><img src="assets/tokengauge.svg" width="100%" alt="Floor 7: TokenGauge. AI coding usage in the Windows taskbar."></a>
 <a href="https://github.com/Martinnezsavemaiwai/tumrai-kortum"><img src="assets/tumrai-kortum.svg" width="100%" alt="Floor 6: TumraiKortum. Thai animated videos. Every frame drawn in code."></a>
 <a href="https://github.com/Martinnezsavemaiwai/Riffcut"><img src="assets/riffcut.svg" width="100%" alt="Floor 5: Riffcut. Thai-first short-form video studio."></a>
@@ -19,6 +21,8 @@
 <details>
 <summary>Text version</summary>
 
+- [Ree](https://github.com/Martinnezsavemaiwai/Ree): Dims each monitor separately. Windows tray app.
+- Phak (private): Thai voice-over CLI with a cloned voice.
 - [TokenGauge](https://github.com/Martinnezsavemaiwai/TokenGauge): AI coding usage in the Windows taskbar.
 - [TumraiKortum](https://github.com/Martinnezsavemaiwai/tumrai-kortum): Thai animated videos. Every frame drawn in code.
 - [Riffcut](https://github.com/Martinnezsavemaiwai/Riffcut): Thai-first short-form video studio.
