@@ -1,0 +1,22 @@
+[
+  {
+    "floor": 9,
+    "name": "Ree",
+    "title": "REE",
+    "subtitle": "Dims each monitor separately. Windows tray app.",
+    "badge": "C#",
+    "color": "#e89ac0",
+    "sprite": ["########", "########", "########", "#..##..#", "########", "########", "...##...", ".######."],
+    "file": "ree.svg"
+  },
+  {
+    "floor": 8,
+    "name": "Phak",
+    "title": "PHAK",
+    "subtitle": "Thai voice-over CLI with a cloned voice.",
+    "private": true,
+    "color": "#6ec6e6",
+    "sprite": ["..####..", ".######.", ".#.##.#.", ".######.", "#..##..#", ".######.", "...##...", "..####.."],
+    "file": "phak.svg"
+  }
+]
