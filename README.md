@@ -5,7 +5,7 @@
 <img src="assets/phak.svg" width="100%" alt="Floor 8: Phak, private. Thai voice-over CLI with a cloned voice.">
 <a href="https://github.com/Martinnezsavemaiwai/TokenGauge"><img src="assets/tokengauge.svg" width="100%" alt="Floor 7: TokenGauge. AI coding usage in the Windows taskbar."></a>
 <a href="https://github.com/Martinnezsavemaiwai/tumrai-kortum"><img src="assets/tumrai-kortum.svg" width="100%" alt="Floor 6: TumraiKortum. Thai animated videos. Every frame drawn in code."></a>
-<a href="https://github.com/Martinnezsavemaiwai/Riffcut"><img src="assets/riffcut.svg" width="100%" alt="Floor 5: Riffcut. Thai-first short-form video studio."></a>
+<img src="assets/riffcut.svg" width="100%" alt="Floor 5: Riffcut, private. Thai-first short-form video studio.">
 <img src="assets/oddmarch.svg" width="100%" alt="Floor 4: Oddmarch, private. 2D lane-battle mobile game, built in Godot.">
 <a href="https://github.com/Martinnezsavemaiwai/Floorbreaker"><img src="assets/floorbreaker.svg" width="100%" alt="Floor 3: Floorbreaker. Browser action roguelite. One boss per floor. Permadeath."></a>
 <a href="https://github.com/Martinnezsavemaiwai/Doppelg-nger"><img src="assets/doppelganger.svg" width="100%" alt="Floor 2: Doppelgänger. Local-first Thai voice cloning app."></a>
@@ -25,7 +25,7 @@
 - Phak (private): Thai voice-over CLI with a cloned voice.
 - [TokenGauge](https://github.com/Martinnezsavemaiwai/TokenGauge): AI coding usage in the Windows taskbar.
 - [TumraiKortum](https://github.com/Martinnezsavemaiwai/tumrai-kortum): Thai animated videos. Every frame drawn in code.
-- [Riffcut](https://github.com/Martinnezsavemaiwai/Riffcut): Thai-first short-form video studio.
+- Riffcut (private): Thai-first short-form video studio.
 - Oddmarch (private): 2D lane-battle mobile game, built in Godot.
 - [Floorbreaker](https://github.com/Martinnezsavemaiwai/Floorbreaker): Browser action roguelite. One boss per floor. Permadeath.
 - [Doppelgänger](https://github.com/Martinnezsavemaiwai/Doppelg-nger): Local-first Thai voice cloning app.
